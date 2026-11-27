@@ -10,7 +10,13 @@ This repository only holds the installers. Get the newest version from
 
 | Platform | File |
 | --- | --- |
+| macOS (Apple Silicon and Intel) | `nits-mac.dmg` |
+| Windows 10 and 11 (64-bit) | `nits-setup.exe` |
 | Linux (64-bit) | `.deb` for Debian and Ubuntu, `.AppImage` for anything else |
 
-Install the `.deb` with `sudo apt install ./nits_amd64.deb`, or make the
-`.AppImage` executable and run it.
+On macOS the app isn't notarized yet: the first time, right-click it and
+choose Open. On Windows, SmartScreen may warn about an unknown publisher:
+choose More info, then Run anyway.
+
+On Linux, install the `.deb` with `sudo apt install ./nits_amd64.deb`, or
+make the `.AppImage` executable and run it.
